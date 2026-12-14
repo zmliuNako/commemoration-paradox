@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+/data/*
+!/data/templates/
+!/data/templates/*.csv
+/runs/
+/outputs/
+/private/

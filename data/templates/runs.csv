@@ -1,0 +1,1 @@
+run_id,source,route,query_or_manifest_url,source_snapshot,parameters,window_start,window_end,accessed_utc,status,page_count,result_count,cap_hit,retries,sha256,git_commit,config_sha256,rights_notes

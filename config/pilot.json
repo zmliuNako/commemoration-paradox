@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "start": "2025-09-01",
+  "end": "2025-09-30",
+  "publication_radius_days": 7,
+  "sensitivity_days": [0, 3, 14],
+  "index_buffer_days": 2,
+  "calibration_dates": ["2025-09-01", "2025-09-13", "2025-09-25"],
+  "seed": "CP-2025-09-v0.1",
+  "streams": ["gkg", "translation.gkg"],
+  "frame_sample_per_stratum": 30,
+  "death_age_lower_bounds": [0, 1, 5, 10, 25, 50, 100, 200],
+  "lexicon": {
+    "zh": ["诞辰", "誕辰", "冥诞", "冥誕", "逝世", "忌日", "祭日", "周年", "週年"],
+    "en": ["birth anniversary", "death anniversary", "anniversary of", "would have turned", "would have been", "years since", "remembering", "centenary"],
+    "es": ["aniversario de su muerte", "natalicio", "aniversario del nacimiento", "años de la muerte", "centenario"],
+    "pt": ["aniversário de nascimento", "anos da morte", "centenário", "se estivesse vivo"],
+    "fr": ["anniversaire de la mort", "anniversaire de sa naissance", "aurait eu", "centenaire"],
+    "de": ["Geburtstag", "Todestag", "wäre heute"],
+    "ru": ["со дня рождения", "со дня смерти", "годовщина смерти", "исполнилось бы"],
+    "ar": ["ذكرى ميلاد", "ذكرى وفاة", "ذكرى رحيل", "ذكرى مولد"],
+    "hi": ["जयंती", "पुण्यतिथि", "जन्म शताब्दी"],
+    "ja": ["生誕", "没後", "命日", "周忌"],
+    "ko": ["탄생", "탄신", "기일", "타계", "주기"],
+    "id": ["hari lahir", "peringatan wafat", "haul", "mengenang"]
+  }
+}

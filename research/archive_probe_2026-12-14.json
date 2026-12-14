@@ -1,0 +1,95 @@
+[
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20250901000000.gkg.csv.zip",
+    "method": "HEAD",
+    "checked_utc": "2026-12-14T02:30:28.035989+00:00",
+    "status": 200,
+    "length": "3374764",
+    "modified": "Sun, 31 Aug 2025 23:48:39 GMT"
+  },
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20250901000000.translation.gkg.csv.zip",
+    "method": "HEAD",
+    "checked_utc": "2026-12-14T02:30:29.302929+00:00",
+    "status": 200,
+    "length": "3643346",
+    "modified": "Mon, 01 Sep 2025 00:03:51 GMT"
+  },
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20250915120000.gkg.csv.zip",
+    "method": "HEAD",
+    "checked_utc": "2026-12-14T02:30:30.581357+00:00",
+    "status": 200,
+    "length": "6108619",
+    "modified": "Mon, 15 Sep 2025 11:51:18 GMT"
+  },
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20250915120000.translation.gkg.csv.zip",
+    "method": "HEAD",
+    "checked_utc": "2026-12-14T02:30:31.903587+00:00",
+    "status": 200,
+    "length": "12745354",
+    "modified": "Mon, 15 Sep 2025 12:07:06 GMT"
+  },
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20250930234500.gkg.csv.zip",
+    "method": "HEAD",
+    "checked_utc": "2026-12-14T02:30:33.223409+00:00",
+    "status": 200,
+    "length": "5826811",
+    "modified": "Tue, 30 Sep 2025 23:34:47 GMT"
+  },
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20250930234500.translation.gkg.csv.zip",
+    "method": "HEAD",
+    "checked_utc": "2026-12-14T02:30:34.452855+00:00",
+    "status": 200,
+    "length": "5362874",
+    "modified": "Tue, 30 Sep 2025 23:49:59 GMT"
+  },
+  {
+    "url": "https://data.commoncrawl.org/crawl-data/CC-NEWS/2025/09/warc.paths.gz",
+    "method": "GET",
+    "checked_utc": "2026-12-14T02:30:35.697309+00:00",
+    "status": 200,
+    "length": "4363",
+    "modified": "Wed, 01 Oct 2025 01:05:12 GMT",
+    "sha256": "3df7c136704e4f5b23e9f88c7ade0c3b47010b97fa2a0fa15c061553c7b5865f",
+    "count": 556,
+    "unique": 556,
+    "first": "crawl-data/CC-NEWS/2025/09/CC-NEWS-20250901004501-03802.warc.gz",
+    "last": "crawl-data/CC-NEWS/2025/09/CC-NEWS-20250930230846-04357.warc.gz",
+    "file_dates": [
+      "20250901",
+      "20250902",
+      "20250903",
+      "20250904",
+      "20250905",
+      "20250906",
+      "20250907",
+      "20250908",
+      "20250909",
+      "20250910",
+      "20250911",
+      "20250912",
+      "20250913",
+      "20250914",
+      "20250915",
+      "20250916",
+      "20250917",
+      "20250918",
+      "20250919",
+      "20250920",
+      "20250921",
+      "20250922",
+      "20250923",
+      "20250924",
+      "20250925",
+      "20250926",
+      "20250927",
+      "20250928",
+      "20250929",
+      "20250930"
+    ]
+  }
+]

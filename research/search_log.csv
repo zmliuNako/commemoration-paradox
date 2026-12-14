@@ -1,0 +1,26 @@
+search_id,url,result
+el,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS:%22collective%20memory%22%20AND%20(TITLE_ABS:wikipedia%20OR%20TITLE_ABS:news)&format=json&pageSize=100,7
+em,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS:%22public%20figures%22%20AND%20TITLE_ABS:memory&format=json&pageSize=50,14
+ep,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS:%22collective%20memory%22%20AND%20TITLE_ABS:anniversar*&format=json&pageSize=50,2
+oaf,"https://api.openalex.org/works?filter=title.search:anniversary%20journalism&select=title,doi&per_page=50",37
+oaf2,"https://api.openalex.org/works?filter=title_and_abstract.search:%22death%20anniversaries%22%20AND%20%22news%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf3,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22birthdays%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf4,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22anniversaries%22%20AND%20%22news%22&select=title,doi&per_page=50",41
+oaf5,"https://api.openalex.org/works?filter=title_and_abstract.search:%22death%20anniversaries%22%20AND%20%22news%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf6,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22birthdays%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf7,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22round%20anniversaries%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf8,"https://api.openalex.org/works?filter=title_and_abstract.search:%22death%20anniversaries%22%20AND%20%22wikipedia%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf9,"https://api.openalex.org/works?filter=title_and_abstract.search:%22birth%20anniversaries%22%20AND%20%22news%22&select=title,doi&per_page=50",7
+oaf10,"https://api.openalex.org/works?filter=title_and_abstract.search:%22commemoration%20paradox%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf11,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22postmortem%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf12,"https://api.openalex.org/works?filter=title_and_abstract.search:%22anniversaries%22%20AND%20%22media%20attention%22%20AND%20%22death%22&select=title,doi&per_page=50",14
+oaf13,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22anniversary%20effect%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf14,"https://api.openalex.org/works?filter=title_and_abstract.search:%22commemoration%22%20AND%20%22Olbers%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf5r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22death%20anniversaries%22%20AND%20%22news%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf10r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22commemoration%20paradox%22&select=title,doi&per_page=50",0
+oaf14r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22commemoration%22%20AND%20%22Olbers%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf7r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22round%20anniversaries%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf8r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22death%20anniversaries%22%20AND%20%22wikipedia%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf11r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22postmortem%22&select=title,doi&per_page=50",Rate limit exceeded
+oaf6r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22birthdays%22&select=title,doi&per_page=50",35
+oaf13r,"https://api.openalex.org/works?filter=title_and_abstract.search:%22collective%20memory%22%20AND%20%22anniversary%20effect%22&select=title,doi&per_page=50",Rate limit exceeded
